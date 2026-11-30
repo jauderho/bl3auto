@@ -1,7 +1,7 @@
 # ClusterFuzzLite builder image.
 # Copies the checked-out source (the code under test, including PRs) into the
 # container rather than git-cloning main, then runs build.sh to compile fuzzers.
-FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:0ebd94f573c7917b93a7edc8cd1db21c167adbd1d9c59943c3ebe4afb7aa4497
+FROM gcr.io/oss-fuzz-base/base-builder-go@sha256:91f4811931acea00f0bdfbb89c7f99acb54fad48068b2792a196bc34fb0b2dbd
 
 COPY . $SRC/bl3auto
 WORKDIR $SRC/bl3auto
