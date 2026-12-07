@@ -1,4 +1,4 @@
-FROM ghcr.io/jauderho/golang:1.27.4-alpine3.24@sha256:3639a8b3e4cc482b070661c2b0e342ed633fd4a982c083b92738f168d9a9b273 AS build
+FROM ghcr.io/jauderho/golang:1.27.4-alpine3.24@sha256:b2a94ea4c24f518d5ed866f61f8960a8daf599fe6608eb05d33d881b13cc38fd AS build
 
 COPY . /go/src/github.com/jauderho/bl3auto
 WORKDIR /go/src/github.com/jauderho/bl3auto
